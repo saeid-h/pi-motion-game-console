@@ -1,5 +1,7 @@
 # Raspberry Games — Motion Game Console
 
+**Raspberry Pi motion games: the body is the controller, with OpenCV motion zones at ~20–30 FPS on a Pi 3B.**
+
 A camera-based motion game console for a 4–6 year old, built for a **Raspberry Pi 3B**.
 The child moves in front of a camera and on-screen games react with colorful visuals
 and sound. No controller — the body is the controller.
@@ -41,6 +43,10 @@ and [`docs/design.md`](docs/design.md) for how the code is structured.
 ## Run
 
 ```bash
+# Install: on the Pi use system packages; on a desktop use pip
+sudo apt install python3-opencv python3-pygame python3-picamera2
+pip install -r requirements.txt
+
 # Test the camera + motion detection standalone (shows live zone values + FPS)
 python3 src/camera.py
 
@@ -60,3 +66,7 @@ docs/
   design.md      # architecture (living doc)
   setup-pi.md    # Raspberry Pi setup guide
 ```
+
+## License
+
+[MIT](LICENSE)
